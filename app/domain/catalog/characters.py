@@ -1,22 +1,24 @@
-from app.domain.entities import CharacterClass
+from app.domain.entities.character import CharacterClass
 
 
 WARRIOR = CharacterClass(
     name="Guerreiro",
     base_life=5,
-    physical_damage=2,
-    magic_damage=0,
-    armor=2,
-    magic_resistance=1,
-    critical_chance=0,
+    base_physical_damage=2,
+    base_magic_damage=0,
+    base_armor=2,
+    base_magic_resistance=1,
+    base_critical_chance=0,
+    base_dice_sides=2,
 )
 
 MAGE = CharacterClass(
     name="Mago",
     base_life=4,
-    physical_damage=0,
-    magic_damage=3,
-    armor=1,
-    magic_resistance=2,
-    critical_chance=0,
+    base_physical_damage=0,
+    base_magic_damage=3,
+    base_armor=1,
+    base_magic_resistance=2,
+    base_critical_chance=0,
+    base_dice_sides=2,
 )

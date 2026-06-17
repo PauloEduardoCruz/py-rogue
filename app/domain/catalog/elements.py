@@ -1,4 +1,4 @@
-from app.domain.entities import Element
+from app.domain.entities.element import Element
 
 
 FIRE = Element(
@@ -7,7 +7,7 @@ FIRE = Element(
     defense_bonus=0,
     damage_bonus=5,
     critical_chance_bonus=2,
-    dice_sides=3,
+    dice_sides_bonus=3,
 )
 
 WATER = Element(
@@ -16,7 +16,7 @@ WATER = Element(
     defense_bonus=2,
     damage_bonus=2,
     critical_chance_bonus=0,
-    dice_sides=4,
+    dice_sides_bonus=4,
 )
 
 EARTH = Element(
@@ -25,7 +25,7 @@ EARTH = Element(
     defense_bonus=2,
     damage_bonus=0,
     critical_chance_bonus=0,
-    dice_sides=5,
+    dice_sides_bonus=5,
 )
 
 AIR = Element(
@@ -34,5 +34,5 @@ AIR = Element(
     defense_bonus=0,
     damage_bonus=0,
     critical_chance_bonus=5,
-    dice_sides=3,
+    dice_sides_bonus=3,
 )

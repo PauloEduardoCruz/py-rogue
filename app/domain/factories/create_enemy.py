@@ -1,6 +1,5 @@
 from app.domain.catalog.constants import ELEMENTS, ENEMY_CLASSES
-from app.domain.entities import Enemy
-
+from app.domain.entities.enemy import Enemy
 
 
 def create_enemy(

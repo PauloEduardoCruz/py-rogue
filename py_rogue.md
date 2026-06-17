@@ -177,11 +177,12 @@ Campos atuais:
 
 - `name`
 - `base_life`
-- `physical_damage`
-- `magic_damage`
-- `armor`
-- `magic_resistance`
-- `critical_chance`
+- `base_physical_damage`
+- `base_magic_damage`
+- `base_armor`
+- `base_magic_resistance`
+- `base_critical_chance`
+- `base_dice_sides`
 
 ### Character
 
@@ -326,21 +327,21 @@ dano_final = max(1, dano_total - proteção_do_alvo)
 Para ataque físico:
 
 ```text
-dano_da_classe = physical_damage
-proteção_do_alvo = armor
+dano_da_classe = base_physical_damage
+proteção_do_alvo = base_armor
 ```
 
 Para ataque mágico:
 
 ```text
-dano_da_classe = magic_damage
-proteção_do_alvo = magic_resistance
+dano_da_classe = base_magic_damage
+proteção_do_alvo = base_magic_resistance
 ```
 
 ### Crítico
 
 ```text
-chance_crítica = critical_chance + critical_chance_bonus_do_elemento
+chance_crítica = base_critical_chance + critical_chance_bonus_do_elemento
 
 se d20 atingir a chance crítica:
     dano_final recebe bônus crítico
@@ -354,16 +355,17 @@ O cálculo exato do crítico pode ser simples no começo e crescer depois.
 |---|---|
 | `base_life` | Vida base de uma classe ou inimigo |
 | `current_hp` | Vida atual durante uma run ou combate |
-| `physical_damage` | Dano físico base |
-| `magic_damage` | Dano mágico base |
-| `armor` | Reduz dano físico |
-| `magic_resistance` | Reduz dano mágico |
-| `critical_chance` | Chance crítica base |
+| `base_physical_damage` | Dano físico base |
+| `base_magic_damage` | Dano mágico base |
+| `base_armor` | Reduz dano físico |
+| `base_magic_resistance` | Reduz dano mágico |
+| `base_critical_chance` | Chance crítica base |
+| `base_dice_sides` | Quantidade de lados do dado base |
 | `life_bonus` | Vida extra fornecida pelo elemento |
 | `defense_bonus` | Defesa extra fornecida pelo elemento |
 | `damage_bonus` | Dano extra fornecido pelo elemento |
 | `critical_chance_bonus` | Chance crítica extra fornecida pelo elemento |
-| `dice_sides` | Quantidade de lados do dado elemental |
+| `dice_sides_bonus` | Quantidade de lados do dado elemental |
 
 ## 13. Bônus durante a run
 

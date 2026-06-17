@@ -15,3 +15,5 @@ Eu vou dar 3 opções, misturando personagem e elemento, talvez futuramente uma 
 
 TODO:
 Revisar tudo entender algumas lógicas antigas
+Preciso fazer o inimigo atacar o player
+Aleatóriedade da classe e do elemento
