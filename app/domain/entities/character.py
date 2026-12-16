@@ -17,6 +17,9 @@ class Character:
     character_class: CharacterClass
     element: Element
     current_hp: int
+    shield: int = 0
+    actions_per_turn: int = 2
+    actions_left: int = 0
 
     @property
     def title(self) -> str:
@@ -41,6 +44,10 @@ class Character:
     @property
     def magic_damage(self) -> int:
         return self.character_class.base_magic_damage + self.element.damage_bonus
+    
+    @property
+    def critical_chance(self) -> int:
+        return self.character_class.base_critical_chance + self.element.critical_chance_bonus
     
     @property
     def dice_sides(self) -> int:

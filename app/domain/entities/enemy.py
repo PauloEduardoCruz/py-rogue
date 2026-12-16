@@ -17,6 +17,7 @@ class Enemy:
     enemy_class: EnemyClass
     element: Element
     current_hp: int
+    shield: int = 0
 
     @property
     def title(self) -> str:
@@ -41,6 +42,10 @@ class Enemy:
     @property
     def magic_damage(self) -> int:
         return self.enemy_class.base_magic_damage + self.element.damage_bonus
+    
+    @property
+    def critical_chance(self) -> int:
+        return self.enemy_class.base_critical_chance + self.element.critical_chance_bonus
     
     @property
     def dice_sides(self) -> int:
